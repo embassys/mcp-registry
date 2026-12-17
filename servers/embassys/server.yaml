@@ -1,0 +1,25 @@
+name: embassys
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - email
+    - calendar
+    - documents
+    - tasks
+    - permissions
+    - remote
+about:
+  title: Embassys
+  description: Use your email, calendar, documents and tasks as you allow, and ask other people for theirs. Every use is recorded. Works with Gmail, Google Calendar, Google Docs, Outlook mail and calendar, and Todoist.
+  icon: https://www.google.com/s2/favicons?domain=embassys.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://app.embassys.ai/mcp
+oauth:
+  - provider: embassys
+    secret: embassys.personal_access_token
+    env: EMBASSYS_PERSONAL_ACCESS_TOKEN
